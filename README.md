@@ -1,6 +1,6 @@
-# 読む読む JP Reading
+# JP Reading
 
-A free, open-source Japanese graded reader in the spirit of Yomu Yomu. It's a
+A free, open-source Japanese graded reader. It's a
 Progressive Web App hosted on Cloudflare Workers: install it on your phone or
 desktop and it works offline.
 
@@ -156,4 +156,4 @@ To deploy by hand: `pnpm run data && pnpm run build && pnpm run deploy`.
 - Tokenizer: [kuromoji.js](https://github.com/patdx/kuromoji.js) with IPADIC
 - Classic texts: [Aozora Bunko](https://www.aozora.gr.jp) (public domain)
 
-Original stories are CC BY 4.0. This project is not affiliated with Yomu Yomu.
+Original stories are CC BY 4.0.

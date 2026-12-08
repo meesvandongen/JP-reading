@@ -13,7 +13,7 @@ export function AboutPage() {
         <div class="topbar-title">About</div>
       </header>
       <h1>
-        <span lang="ja">読む読む</span> JP Reading
+        JP Reading
       </h1>
       <p>
         A free, open-source Japanese reader. Graded stories from Beginner 1 to Master, classic literature, and any text you paste — all with
@@ -57,7 +57,6 @@ export function AboutPage() {
           <b>Original stories</b> — written for this project, CC BY 4.0.
         </li>
       </ul>
-      <p class="muted small">Inspired by graded-reader apps such as Yomu Yomu. Not affiliated with them.</p>
     </div>
   )
 }

@@ -146,7 +146,7 @@ export function LibraryPage() {
       <header class="home-head">
         <div>
           <h1 class="brand">
-            <span lang="ja">読む読む</span> <small>JP Reading</small>
+            JP Reading
           </h1>
         </div>
         <div class="home-stats">

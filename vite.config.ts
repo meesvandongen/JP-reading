@@ -21,7 +21,7 @@ export default defineConfig({
       includeAssets: ['favicon.svg', 'icons/*.png'],
       manifest: {
         id: './',
-        name: 'JP Reading — 読む読む',
+        name: 'JP Reading',
         short_name: 'JP Reading',
         description:
           'Read Japanese stories with tap-to-look-up dictionary, furigana, romaji, pitch accent, audio, translations and SRS flashcards. Paste any Japanese text to read it the same way.',
