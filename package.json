@@ -30,7 +30,7 @@
     "@types/node": "^26.6.5",
     "@types/sax": "^1.2.7",
     "@types/wanakana": "^5.0.0",
-    "sax": "^1.6.1",
+    "sax": "^2.0.0",
     "typescript": "^7.0.2",
     "vite-plugin-pwa": "^2.0.0",
     "vite-plus": "catalog:",
